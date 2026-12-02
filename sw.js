@@ -1,5 +1,5 @@
 // Service Worker: lưu app vào bộ nhớ đệm để chơi offline. Không gửi dữ liệu người dùng đi đâu.
-const VERSION = 'rubik3x3-v1.1.0';
+const VERSION = 'rubik3x3-v1.2.0';
 const CORE = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
